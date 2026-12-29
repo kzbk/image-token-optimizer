@@ -1,0 +1,9 @@
+{
+  "name": "image-token-optimizer",
+  "description": "Image analysis token optimization: Claude opens a smaller copy of an image when your question doesn't need the details.",
+  "version": "0.1.0",
+  "author": { "name": "kzbk" },
+  "repository": "https://github.com/kzbk/image-token-optimizer",
+  "license": "MIT",
+  "keywords": ["image", "tokens", "vision", "optimization", "resize"]
+}

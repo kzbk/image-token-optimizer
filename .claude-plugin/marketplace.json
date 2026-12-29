@@ -1,0 +1,12 @@
+{
+  "name": "image-token-optimizer",
+  "description": "Image analysis token optimization for Claude Code",
+  "owner": { "name": "kzbk" },
+  "plugins": [
+    {
+      "name": "image-token-optimizer",
+      "source": "./",
+      "description": "Claude opens a smaller copy of an image when your question doesn't need the details."
+    }
+  ]
+}
